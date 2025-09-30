@@ -8,7 +8,7 @@ def calcular_media(lista_notas):
     return soma / quantidade
 notas = []
 for i in range(4):
-    nota = float(input(f"Digite a {i+1}ª nota: "))
+    nota = float(input(f"Digite a {i+1} nota: "))
     notas.append(nota)
 media = calcular_media(notas)
 print(f"Média = {media}")
@@ -21,20 +21,18 @@ else:
 # questao 4 (lista de convidados)
 nomes = []
 for i in range(5):
-    n = input(f"Digite o {i+1}º nome: ")
-    nomes.append(n)
-busca = input("Digite o número que deseja procurar: ")
+    no = input(f"Digite o {i+1} nome: ")
+    nomes.append(no)
+busca = input("Digite o nome que deseja procurar: ")
 encontrado = False
-posicao = 1
 for i in range(len(nomes)):
     if nomes[i] == busca:
         encontrado = True
-        posicao = i+1
         break
 if encontrado:
-    print(f"Nome {busca} encontrado na posição {posicao}.")
+    print(f"convidado {busca} encontrado(a) na lista!")
 else:
-    print("Nome não encontrado na lista.")
+    print("convidado não encontrado na lista.")
 
 
 #questao 8(contagem regressiva)
@@ -42,4 +40,4 @@ contador = 10
 for i in range(10,-1,-1):
     print(i)
     contador - 1
-print("EXPLODIUUUUUUUUUU")
+print("EXPLODIUUUUUUUUUU!!!")
